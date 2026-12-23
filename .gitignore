@@ -1,0 +1,31 @@
+# Build outputs
+build/
+bin/
+*.o
+*.d
+*.a
+*.so
+*.out
+*.exe
+a.out
+tftp_server
+tftp_client
+test_protocol
+
+# Python test cache
+__pycache__/
+*.py[cod]
+
+# Debug / crash artifacts
+core
+core.*
+vgcore.*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
