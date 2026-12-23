@@ -9,7 +9,7 @@
  *              locks onto the server worker's assigned TID port.
  */
 
-#define _POSIX_C_SOURCE 200809L
+#define _XOPEN_SOURCE 700
 
 #include "tftp_client.h"
 

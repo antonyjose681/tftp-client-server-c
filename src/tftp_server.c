@@ -9,7 +9,7 @@
  *              and returns standard RFC 1350 ERROR packets on failure.
  */
 
-#define _POSIX_C_SOURCE 200809L
+#define _XOPEN_SOURCE 700
 
 #include "tftp_server.h"
 
